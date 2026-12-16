@@ -1,0 +1,22 @@
+{
+  "title": "Relativistic Bohm-Dirac Pilot-Wave Dynamics on Lorentz-Invariant Causal Sets: Foliation Independence, Continuous Entanglement, and Bell/GHZ Benchmarks",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Adamini, Nicolas",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Standalone C99/Python 3 benchmark suite and preprint demonstrating foliation-independent relativistic Bohm-Dirac pilot-wave dynamics directly on Lorentz-invariant Poisson causal sets, verifying machine-precision Born-rule equivariance, Bell/CHSH and GHZ/W nonlocality without signaling, and continuous spatial entanglement without fermion doubling.",
+  "keywords": [
+    "Causal Set Theory",
+    "Bohmian Mechanics",
+    "Dirac Equation",
+    "Quantum Foundations",
+    "Bell Inequality",
+    "Lorentz Invariance"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
