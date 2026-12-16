@@ -1,0 +1,33 @@
+==============================================================================
+  QUANTUM SEQUENTIAL GROWTH (QSG) AUDIT: BELL, GHZ, SWAPPING & COVARIANCE
+==============================================================================
+
+[Law 1] Rideout-Sorkin Classical Sequential Growth (CSG, real positive P >= 0):
+  Max Birth-Order Diff = 1.11e-16,  FTL Signaling Leak = 0.00e+00
+  Maximum CHSH Score S = 2.000000  (HARD BELL WALL: S <= 2.000! FAILS QM!)
+
+[Law 2] Forward Born-Collapse Sequential Growth (Single-History Collapse at Birth):
+  CHSH Score S                  = -2.828427  (exact 2*sqrt(2)!)
+  Final Joint Order Diff |AB-BA|= 2.78e-17  (observable probabilities ARE covariant!)
+  FTL Signaling Leak            = 5.55e-17  (zero FTL signaling!)
+  Intermediate State Overlap    = 0.1464 (< 1.000! HIDDEN BIRTH-ORDER FOLIATION!)
+
+[Law 3] Quantum Sequential Growth (QSG) via Growing Decoherence Functional D(h, h'):
+  Bell V-web     : S = -2.828427,  Max D(h,h') diff across 2! orders  = 2.78e-17
+  GHZ 3-fork     : XYY=-1.0000, YXY=-1.0000, YYX=-1.0000, XXX=+1.0000
+                   Max D(h,h') diff across ALL 3! = 6 birth orders     = 0.00e+00
+  Swap W-web     : S_swap = -2.828427 (incl. delayed-choice A,D before BC!)
+                   Max D(h,h') diff across ALL 3! = 6 birth orders     = 1.39e-17
+
+[Law 4] Microscopic Single-History Truth Assignment Audit (Sorkin Anhomomorphic Wall):
+  Classical 0/1 truth assignments satisfying all 4 GHZ constraints: 0 / 64 (EXACT ZERO!)
+  Honest Theorem Exposed:
+    - Forward Quantum Sequential Growth of D(h,h') IS 100% Lorentz-covariant
+      (exact 0.00e+00 birth-order dependence across Bell, GHZ & Delayed-Choice Swapping!)
+      with ZERO pre-given 4D block universe and ZERO preferred foliation.
+    - HOWEVER, because 0/64 classical microscopic valuations survive GHZ, definite
+      0/1 outcomes CANNOT be assigned microscopically before measurement without
+      either: (i) Sorkin's Co-Event / Decohered-Record Realism (definite reality
+      attaches to decohered macroscopic records where D(h,h') ~ 0 for h != h'), OR
+      (ii) Law 2's hidden microscopic birth-order collapse (observably covariant,
+      but microscopically frame-dependent).
