@@ -29,8 +29,14 @@ echo "=== [6/7] Absence of Nielsen-Ninomiya Fermion Doubling on Poisson Causal S
 "$CC" -O3 "$ROOT/src/fermion_doubling_test.c" -lm -o "$ROOT/bin/fermion_doubling_test"
 "$ROOT/bin/fermion_doubling_test" | tee "$ROOT/results/06_fermion_doubling_test.txt"
 
-echo "=== [7/7] Purely Combinatorial 3+1D Johnston Propagator (Binary Links Only) ==="
+echo "=== [7/9] Purely Combinatorial 3+1D Johnston Propagator (Binary Links Only) ==="
 "$CC" -O3 "$ROOT/src/johnston_3p1d.c" -lm -o "$ROOT/bin/johnston_3p1d"
 "$ROOT/bin/johnston_3p1d" | tee "$ROOT/results/07_johnston_3p1d.txt"
 
-echo "=== ALL 7 BENCHMARKS COMPLETED SUCCESSFULLY ==="
+echo "=== [8/9] Relativistic Dirac-Bohm Singlet Bell-CHSH + 4D Causal-Set U(1)/SU(2) Holonomy ==="
+"$PYTHON" "$ROOT/src/action24_bohm_bell_ab_causalset.py" | tee "$ROOT/results/08_bohm_bell_ab_causalset.txt"
+
+echo "=== [9/9] Exact Unitary Causal-Set Black-Hole Page Curve & Hayden-Preskill Recovery ==="
+"$PYTHON" "$ROOT/src/action27_causal_bh_page_curve.py" | tee "$ROOT/results/09_causal_bh_page_curve.txt"
+
+echo "=== ALL 9 BENCHMARKS COMPLETED SUCCESSFULLY ==="
